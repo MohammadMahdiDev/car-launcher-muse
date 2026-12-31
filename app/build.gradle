@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'ir.mahdi.carlauncher'
+ compileSdk 34
+ defaultConfig { applicationId 'ir.mahdi.carlauncher'; minSdk 23; targetSdk 28; versionCode 1; versionName '1.0' }
+ buildTypes { release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt') } }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}

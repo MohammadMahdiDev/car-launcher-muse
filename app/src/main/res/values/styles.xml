@@ -1,0 +1,1 @@
+<resources><style name="Theme.Car" parent="android:style/Theme.Material.NoActionBar"><item name="android:windowFullscreen">true</item><item name="android:windowBackground">#05080D</item><item name="android:fontFamily">sans</item></style></resources>
